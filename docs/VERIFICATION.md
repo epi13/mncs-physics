@@ -3,7 +3,7 @@
 Canonical parameters: m = 2 kg, a = 3 m/s², v = 3 m/s;
 canonical drop: 1 kg from rest, F = −g0, dt = 1 s.
 51 native `mncs test` declarations across 7 suites, all PASS,
-plus a 46-check independent oracle (`tools/oracle_physics.py`,
+plus a 45-check independent oracle (`mncs-reference-studies/experimental/native-oracles/mncs-physics/tools/oracle_physics.py`,
 exact rationals + IEEE-754 cross-checks), all PASS.
 
 ## Dimensions (dim, 5 tests)
@@ -77,6 +77,4 @@ exact rationals + IEEE-754 cross-checks), all PASS.
 
 ## Reproduction
 
-`python3 scripts/run_tests.py` (native suites + oracle + evidence
-JSON under `target/`). Full run ≈2 min (toolchain invocations
-dominate; physics cost is negligible).
+Run each command in the project entry in the README from the repository root. Each suite writes its own JSON result under `target/`. Independent checks in `mncs-reference-studies/experimental/native-oracles/mncs-physics/` run separately.

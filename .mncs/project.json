@@ -1,7 +1,7 @@
 {
   "schema_version": "mncs-family.repository-manifest/v0alpha1",
   "repository": "mncs-physics",
-  "revision": 2,
+  "revision": 3,
   "manifest_location": "in-repository",
   "authority": {"note": "Physics owns scientifically accurate machine-native physics substrate; correctness outranks convenience, and approximate execution must be explicit."},
   "contracts": {
@@ -9,7 +9,15 @@
       {"contract": "physics-core", "version": "0.1", "kind": "mncs-library", "stability": "experimental", "fingerprint_sources": ["src/physics/"]}
     ],
     "consumes": [],
-    "tests": [{"test": "physics-tests", "covers": ["physics-core"], "obligation": "self", "command": {"argv": ["python3", "scripts/run_tests.py"]}}]
+    "tests": [
+      {"test": "physics-constant", "covers": ["physics-core"], "obligation": "self", "command": {"argv": ["../mncs-language/target/release/mncs", "test", "tests/native/constant_tests.mncs", "--library", "src", "--library", "../mncs-numerics/src", "--library", "../mncs-geometry/src", "--library", "../mncs-test/native", "--library", "../mncs-stdlib/library", "--result", "target/constant.json", "--format", "json"], "timeout_seconds": 300}},
+      {"test": "physics-dim", "covers": ["physics-core"], "obligation": "self", "command": {"argv": ["../mncs-language/target/release/mncs", "test", "tests/native/dim_tests.mncs", "--library", "src", "--library", "../mncs-numerics/src", "--library", "../mncs-geometry/src", "--library", "../mncs-test/native", "--library", "../mncs-stdlib/library", "--result", "target/dim.json", "--format", "json"], "timeout_seconds": 300}},
+      {"test": "physics-mech", "covers": ["physics-core"], "obligation": "self", "command": {"argv": ["../mncs-language/target/release/mncs", "test", "tests/native/mech_tests.mncs", "--library", "src", "--library", "../mncs-numerics/src", "--library", "../mncs-geometry/src", "--library", "../mncs-test/native", "--library", "../mncs-stdlib/library", "--result", "target/mech.json", "--format", "json"], "timeout_seconds": 300}},
+      {"test": "physics-model1d", "covers": ["physics-core"], "obligation": "self", "command": {"argv": ["../mncs-language/target/release/mncs", "test", "tests/native/model1d_tests.mncs", "--library", "src", "--library", "../mncs-numerics/src", "--library", "../mncs-geometry/src", "--library", "../mncs-test/native", "--library", "../mncs-stdlib/library", "--result", "target/model1d.json", "--format", "json"], "timeout_seconds": 300}},
+      {"test": "physics-quantity", "covers": ["physics-core"], "obligation": "self", "command": {"argv": ["../mncs-language/target/release/mncs", "test", "tests/native/quantity_tests.mncs", "--library", "src", "--library", "../mncs-numerics/src", "--library", "../mncs-geometry/src", "--library", "../mncs-test/native", "--library", "../mncs-stdlib/library", "--result", "target/quantity.json", "--format", "json"], "timeout_seconds": 300}},
+      {"test": "physics-unit", "covers": ["physics-core"], "obligation": "self", "command": {"argv": ["../mncs-language/target/release/mncs", "test", "tests/native/unit_tests.mncs", "--library", "src", "--library", "../mncs-numerics/src", "--library", "../mncs-geometry/src", "--library", "../mncs-test/native", "--library", "../mncs-stdlib/library", "--result", "target/unit.json", "--format", "json"], "timeout_seconds": 300}},
+      {"test": "physics-vecmech", "covers": ["physics-core"], "obligation": "self", "command": {"argv": ["../mncs-language/target/release/mncs", "test", "tests/native/vecmech_tests.mncs", "--library", "src", "--library", "../mncs-numerics/src", "--library", "../mncs-geometry/src", "--library", "../mncs-test/native", "--library", "../mncs-stdlib/library", "--result", "target/vecmech.json", "--format", "json"], "timeout_seconds": 300}}
+    ]
   }
 ,
   "projection_inventory": ".mncs/projections.json",

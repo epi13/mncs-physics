@@ -12,11 +12,17 @@
   ],
   "dependencies": [],
   "entry": [
-    "python3 scripts/run_tests.py"
+    "../mncs-language/target/release/mncs test tests/native/constant_tests.mncs --library src --library ../mncs-numerics/src --library ../mncs-geometry/src --library ../mncs-test/native --library ../mncs-stdlib/library --result target/constant.json --format json",
+    "../mncs-language/target/release/mncs test tests/native/dim_tests.mncs --library src --library ../mncs-numerics/src --library ../mncs-geometry/src --library ../mncs-test/native --library ../mncs-stdlib/library --result target/dim.json --format json",
+    "../mncs-language/target/release/mncs test tests/native/mech_tests.mncs --library src --library ../mncs-numerics/src --library ../mncs-geometry/src --library ../mncs-test/native --library ../mncs-stdlib/library --result target/mech.json --format json",
+    "../mncs-language/target/release/mncs test tests/native/model1d_tests.mncs --library src --library ../mncs-numerics/src --library ../mncs-geometry/src --library ../mncs-test/native --library ../mncs-stdlib/library --result target/model1d.json --format json",
+    "../mncs-language/target/release/mncs test tests/native/quantity_tests.mncs --library src --library ../mncs-numerics/src --library ../mncs-geometry/src --library ../mncs-test/native --library ../mncs-stdlib/library --result target/quantity.json --format json",
+    "../mncs-language/target/release/mncs test tests/native/unit_tests.mncs --library src --library ../mncs-numerics/src --library ../mncs-geometry/src --library ../mncs-test/native --library ../mncs-stdlib/library --result target/unit.json --format json",
+    "../mncs-language/target/release/mncs test tests/native/vecmech_tests.mncs --library src --library ../mncs-numerics/src --library ../mncs-geometry/src --library ../mncs-test/native --library ../mncs-stdlib/library --result target/vecmech.json --format json"
   ],
   "purpose": "Scientifically accurate machine-native physics substrate for MNCS: quantities, mechanics, integration, and conservation with explicit numerical contracts, where correctness outranks convenience.",
   "repository": "mncs-physics",
   "schema_version": "mncs.project-view/1",
-  "source_identity": "sha256:353b19088eaf699b7db18a2bca8b6dfc0933f8bafd7a5e9ba995ca19a339b8db",
+  "source_identity": "sha256:a2b2777f18af1b2b97f2f83b4e5e1671b84c7d8fd1df0fa1c9a49b8ab9fb2507",
   "structure": {}
 }

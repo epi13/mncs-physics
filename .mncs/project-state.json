@@ -2,7 +2,13 @@
   "schema_version": "mncs.project-intent/1",
   "purpose": "Scientifically accurate machine-native physics substrate for MNCS: quantities, mechanics, integration, and conservation with explicit numerical contracts, where correctness outranks convenience.",
   "entry": [
-    "python3 scripts/run_tests.py"
+    "../mncs-language/target/release/mncs test tests/native/constant_tests.mncs --library src --library ../mncs-numerics/src --library ../mncs-geometry/src --library ../mncs-test/native --library ../mncs-stdlib/library --result target/constant.json --format json",
+    "../mncs-language/target/release/mncs test tests/native/dim_tests.mncs --library src --library ../mncs-numerics/src --library ../mncs-geometry/src --library ../mncs-test/native --library ../mncs-stdlib/library --result target/dim.json --format json",
+    "../mncs-language/target/release/mncs test tests/native/mech_tests.mncs --library src --library ../mncs-numerics/src --library ../mncs-geometry/src --library ../mncs-test/native --library ../mncs-stdlib/library --result target/mech.json --format json",
+    "../mncs-language/target/release/mncs test tests/native/model1d_tests.mncs --library src --library ../mncs-numerics/src --library ../mncs-geometry/src --library ../mncs-test/native --library ../mncs-stdlib/library --result target/model1d.json --format json",
+    "../mncs-language/target/release/mncs test tests/native/quantity_tests.mncs --library src --library ../mncs-numerics/src --library ../mncs-geometry/src --library ../mncs-test/native --library ../mncs-stdlib/library --result target/quantity.json --format json",
+    "../mncs-language/target/release/mncs test tests/native/unit_tests.mncs --library src --library ../mncs-numerics/src --library ../mncs-geometry/src --library ../mncs-test/native --library ../mncs-stdlib/library --result target/unit.json --format json",
+    "../mncs-language/target/release/mncs test tests/native/vecmech_tests.mncs --library src --library ../mncs-numerics/src --library ../mncs-geometry/src --library ../mncs-test/native --library ../mncs-stdlib/library --result target/vecmech.json --format json"
   ],
   "milestones": [
     {
