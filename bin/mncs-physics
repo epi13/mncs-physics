@@ -1,0 +1,275 @@
+#!/usr/bin/env -S mncs-gen10 run-launcher
+{
+  "schema_version": "mncs.launcher/1",
+  "descriptor": "../applications/launcher.json",
+  "step_budget": 2000000,
+  "inspect_arguments": 1,
+  "routes": {
+    "constant": {
+      "program": "@self",
+      "skip": 1,
+      "prefix": [
+        "test",
+        {
+          "relative": "../tests/native/constant_tests.mncs"
+        },
+        "--library",
+        {
+          "relative": "../src"
+        },
+        "--library",
+        {
+          "relative": "../../mncs-numerics",
+          "root_env": "MNCS_NUMERICS_ROOT",
+          "suffix": "src"
+        },
+        "--library",
+        {
+          "relative": "../../mncs-geometry",
+          "root_env": "MNCS_GEOMETRY_ROOT",
+          "suffix": "src"
+        },
+        "--library",
+        {
+          "relative": "../../mncs-test",
+          "root_env": "MNCS_TEST_ROOT",
+          "suffix": "native"
+        },
+        "--library",
+        {
+          "relative": "../../mncs-stdlib",
+          "root_env": "MNCS_STDLIB_ROOT",
+          "suffix": "library"
+        }
+      ]
+    },
+    "dim": {
+      "program": "@self",
+      "skip": 1,
+      "prefix": [
+        "test",
+        {
+          "relative": "../tests/native/dim_tests.mncs"
+        },
+        "--library",
+        {
+          "relative": "../src"
+        },
+        "--library",
+        {
+          "relative": "../../mncs-numerics",
+          "root_env": "MNCS_NUMERICS_ROOT",
+          "suffix": "src"
+        },
+        "--library",
+        {
+          "relative": "../../mncs-geometry",
+          "root_env": "MNCS_GEOMETRY_ROOT",
+          "suffix": "src"
+        },
+        "--library",
+        {
+          "relative": "../../mncs-test",
+          "root_env": "MNCS_TEST_ROOT",
+          "suffix": "native"
+        },
+        "--library",
+        {
+          "relative": "../../mncs-stdlib",
+          "root_env": "MNCS_STDLIB_ROOT",
+          "suffix": "library"
+        }
+      ]
+    },
+    "mech": {
+      "program": "@self",
+      "skip": 1,
+      "prefix": [
+        "test",
+        {
+          "relative": "../tests/native/mech_tests.mncs"
+        },
+        "--library",
+        {
+          "relative": "../src"
+        },
+        "--library",
+        {
+          "relative": "../../mncs-numerics",
+          "root_env": "MNCS_NUMERICS_ROOT",
+          "suffix": "src"
+        },
+        "--library",
+        {
+          "relative": "../../mncs-geometry",
+          "root_env": "MNCS_GEOMETRY_ROOT",
+          "suffix": "src"
+        },
+        "--library",
+        {
+          "relative": "../../mncs-test",
+          "root_env": "MNCS_TEST_ROOT",
+          "suffix": "native"
+        },
+        "--library",
+        {
+          "relative": "../../mncs-stdlib",
+          "root_env": "MNCS_STDLIB_ROOT",
+          "suffix": "library"
+        }
+      ]
+    },
+    "model1d": {
+      "program": "@self",
+      "skip": 1,
+      "prefix": [
+        "test",
+        {
+          "relative": "../tests/native/model1d_tests.mncs"
+        },
+        "--library",
+        {
+          "relative": "../src"
+        },
+        "--library",
+        {
+          "relative": "../../mncs-numerics",
+          "root_env": "MNCS_NUMERICS_ROOT",
+          "suffix": "src"
+        },
+        "--library",
+        {
+          "relative": "../../mncs-geometry",
+          "root_env": "MNCS_GEOMETRY_ROOT",
+          "suffix": "src"
+        },
+        "--library",
+        {
+          "relative": "../../mncs-test",
+          "root_env": "MNCS_TEST_ROOT",
+          "suffix": "native"
+        },
+        "--library",
+        {
+          "relative": "../../mncs-stdlib",
+          "root_env": "MNCS_STDLIB_ROOT",
+          "suffix": "library"
+        }
+      ]
+    },
+    "quantity": {
+      "program": "@self",
+      "skip": 1,
+      "prefix": [
+        "test",
+        {
+          "relative": "../tests/native/quantity_tests.mncs"
+        },
+        "--library",
+        {
+          "relative": "../src"
+        },
+        "--library",
+        {
+          "relative": "../../mncs-numerics",
+          "root_env": "MNCS_NUMERICS_ROOT",
+          "suffix": "src"
+        },
+        "--library",
+        {
+          "relative": "../../mncs-geometry",
+          "root_env": "MNCS_GEOMETRY_ROOT",
+          "suffix": "src"
+        },
+        "--library",
+        {
+          "relative": "../../mncs-test",
+          "root_env": "MNCS_TEST_ROOT",
+          "suffix": "native"
+        },
+        "--library",
+        {
+          "relative": "../../mncs-stdlib",
+          "root_env": "MNCS_STDLIB_ROOT",
+          "suffix": "library"
+        }
+      ]
+    },
+    "unit": {
+      "program": "@self",
+      "skip": 1,
+      "prefix": [
+        "test",
+        {
+          "relative": "../tests/native/unit_tests.mncs"
+        },
+        "--library",
+        {
+          "relative": "../src"
+        },
+        "--library",
+        {
+          "relative": "../../mncs-numerics",
+          "root_env": "MNCS_NUMERICS_ROOT",
+          "suffix": "src"
+        },
+        "--library",
+        {
+          "relative": "../../mncs-geometry",
+          "root_env": "MNCS_GEOMETRY_ROOT",
+          "suffix": "src"
+        },
+        "--library",
+        {
+          "relative": "../../mncs-test",
+          "root_env": "MNCS_TEST_ROOT",
+          "suffix": "native"
+        },
+        "--library",
+        {
+          "relative": "../../mncs-stdlib",
+          "root_env": "MNCS_STDLIB_ROOT",
+          "suffix": "library"
+        }
+      ]
+    },
+    "vecmech": {
+      "program": "@self",
+      "skip": 1,
+      "prefix": [
+        "test",
+        {
+          "relative": "../tests/native/vecmech_tests.mncs"
+        },
+        "--library",
+        {
+          "relative": "../src"
+        },
+        "--library",
+        {
+          "relative": "../../mncs-numerics",
+          "root_env": "MNCS_NUMERICS_ROOT",
+          "suffix": "src"
+        },
+        "--library",
+        {
+          "relative": "../../mncs-geometry",
+          "root_env": "MNCS_GEOMETRY_ROOT",
+          "suffix": "src"
+        },
+        "--library",
+        {
+          "relative": "../../mncs-test",
+          "root_env": "MNCS_TEST_ROOT",
+          "suffix": "native"
+        },
+        "--library",
+        {
+          "relative": "../../mncs-stdlib",
+          "root_env": "MNCS_STDLIB_ROOT",
+          "suffix": "library"
+        }
+      ]
+    }
+  }
+}

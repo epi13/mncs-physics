@@ -6,31 +6,31 @@
 Scientifically accurate machine-native physics substrate for MNCS: quantities, mechanics, integration, and conservation with explicit numerical contracts, where correctness outranks convenience.
 
 ```bash
-../mncs-language/target/release/mncs test tests/native/constant_tests.mncs --library src --library ../mncs-numerics/src --library ../mncs-geometry/src --library ../mncs-test/native --library ../mncs-stdlib/library --result target/constant.json --format json
+bin/mncs-physics constant --result target/constant.json --format json
 ```
 
 ```bash
-../mncs-language/target/release/mncs test tests/native/dim_tests.mncs --library src --library ../mncs-numerics/src --library ../mncs-geometry/src --library ../mncs-test/native --library ../mncs-stdlib/library --result target/dim.json --format json
+bin/mncs-physics dim --result target/dim.json --format json
 ```
 
 ```bash
-../mncs-language/target/release/mncs test tests/native/mech_tests.mncs --library src --library ../mncs-numerics/src --library ../mncs-geometry/src --library ../mncs-test/native --library ../mncs-stdlib/library --result target/mech.json --format json
+bin/mncs-physics mech --result target/mech.json --format json
 ```
 
 ```bash
-../mncs-language/target/release/mncs test tests/native/model1d_tests.mncs --library src --library ../mncs-numerics/src --library ../mncs-geometry/src --library ../mncs-test/native --library ../mncs-stdlib/library --result target/model1d.json --format json
+bin/mncs-physics model1d --result target/model1d.json --format json
 ```
 
 ```bash
-../mncs-language/target/release/mncs test tests/native/quantity_tests.mncs --library src --library ../mncs-numerics/src --library ../mncs-geometry/src --library ../mncs-test/native --library ../mncs-stdlib/library --result target/quantity.json --format json
+bin/mncs-physics quantity --result target/quantity.json --format json
 ```
 
 ```bash
-../mncs-language/target/release/mncs test tests/native/unit_tests.mncs --library src --library ../mncs-numerics/src --library ../mncs-geometry/src --library ../mncs-test/native --library ../mncs-stdlib/library --result target/unit.json --format json
+bin/mncs-physics unit --result target/unit.json --format json
 ```
 
 ```bash
-../mncs-language/target/release/mncs test tests/native/vecmech_tests.mncs --library src --library ../mncs-numerics/src --library ../mncs-geometry/src --library ../mncs-test/native --library ../mncs-stdlib/library --result target/vecmech.json --format json
+bin/mncs-physics vecmech --result target/vecmech.json --format json
 ```
 
 Declared capabilities (declarations do not establish execution health):
@@ -82,3 +82,9 @@ tests plus a 45-check independent oracle, all passing. Details in
 ## Verification
 
 Run each command in the project entry above from the repository root. Each suite writes its own JSON result under `target/`. Independent checks in `mncs-reference-studies/experimental/native-oracles/mncs-physics/` run separately.
+
+## Native launcher
+
+Install `mncs-gen10` on PATH. Place `mncs-numerics`, `mncs-test`, `mncs-stdlib`, `mncs-geometry` beside this checkout, including when using a linked worktree. The [CI workflow](.github/workflows/ci.yml) pins the versions.
+
+For text output on Linux, run `bin/mncs-physics constant --format text`. On Windows use `mncs-gen10.exe run-launcher bin/mncs-physics constant --format text`.
